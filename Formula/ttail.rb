@@ -1,25 +1,25 @@
 class Ttail < Formula
   desc "Small program to display last N lines of output."
   homepage "https://github.com/DTchebotarev/ttail"
-  version "0.3.2"
+  version "0.3.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.2/ttail-aarch64-apple-darwin.tar.xz"
-      sha256 "714a0664d2855f47ad0d414ff3f92a6b952d8d468802de98cdf837766107b180"
+      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.3/ttail-aarch64-apple-darwin.tar.xz"
+      sha256 "c4469ff90639b5bebd78d5c88beafd758aaafb44e86d28d2b344eb5e842e2003"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.2/ttail-x86_64-apple-darwin.tar.xz"
-      sha256 "a0f09037cc56b3e90c040b63c3eaebd0580d4fcb1eec94461f8dcf6e322b0640"
+      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.3/ttail-x86_64-apple-darwin.tar.xz"
+      sha256 "8847193cb26ce39f1ac44d7ebb98759747e2e90a20f4f575a0989355ca254beb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.2/ttail-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0b0b0793ced2133642585ee531aac469fab10e059f062be21e092077ea081b8c"
+      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.3/ttail-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9d962a5bcef139ebb95375488a7e4c63000f5bb953d4058867fd6810d9f07430"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.2/ttail-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9eff410a68f068f2ded575288a5d30222f059701f0a40a4aab2c6905ac782207"
+      url "https://github.com/DTchebotarev/ttail/releases/download/v0.3.3/ttail-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3778af4b9932c27e742fec02c89b0a92f557a8a39008696fc939f6ed6b6dab0b"
     end
   end
   license "MIT"
